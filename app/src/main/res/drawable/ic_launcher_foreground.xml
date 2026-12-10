@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- speech bubble -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M39,33H69A9,9 0 0 1 78,42V61A9,9 0 0 1 69,70H52L39,81V70A9,9 0 0 1 30,61V42A9,9 0 0 1 39,33Z" />
+    <!-- recall arrow: three quarters of a circle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF4F46E5"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round"
+        android:pathData="M54,43A8.5,8.5 0 1 0 62.5,51.5" />
+    <!-- arrow head -->
+    <path
+        android:fillColor="#FF4F46E5"
+        android:pathData="M62.5,45.5L58.6,51.5H66.4Z" />
+</vector>
