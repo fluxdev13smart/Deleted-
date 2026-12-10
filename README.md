@@ -1,4 +1,4 @@
-# Deleted Msg Saver
+# Recall
 
 Saves WhatsApp messages from notifications so you can still read them after the sender deletes them (Android only, text only).
 

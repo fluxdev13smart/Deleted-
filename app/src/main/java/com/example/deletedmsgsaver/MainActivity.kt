@@ -77,7 +77,7 @@ fun App() {
 
     Column(Modifier.fillMaxSize().padding(top = 32.dp)) {
         Text(
-            "Deleted Msg Saver",
+            "Recall",
             style = MaterialTheme.typography.headlineSmall,
             modifier = Modifier.padding(16.dp)
         )

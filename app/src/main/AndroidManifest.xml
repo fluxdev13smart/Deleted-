@@ -3,7 +3,7 @@
 
     <application
         android:allowBackup="false"
-        android:label="Deleted Msg Saver"
+        android:label="Recall"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
         <activity
@@ -18,7 +18,7 @@
         <service
             android:name=".WaListenerService"
             android:exported="true"
-            android:label="Deleted Msg Saver"
+            android:label="Recall"
             android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
             <intent-filter>
                 <action android:name="android.service.notification.NotificationListenerService" />
